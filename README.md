@@ -83,4 +83,4 @@ PYTHONPATH=software python -m unittest discover -s software/tests -v
 
 ## Attribution
 
-Upstream data and pretrained weights retain their original terms. Vendored TabM 0.0.3, RTDL numerical embeddings 0.0.12, and RTDL revisiting models 0.0.2 retain their license notices in `models/vendor/`. A project-wide reuse license has not been selected.
+Upstream data and pretrained weights retain their original terms. Vendored TabM 0.0.3, RTDL numerical embeddings 0.0.12, and RTDL revisiting models 0.0.2 retain their license notices in `models/vendor/`.
